@@ -9,7 +9,7 @@
     "@govuk-prototype-kit/common-templates": "3.0.1",
     "@ministryofjustice/frontend": "^11.1.0",
     "govuk-frontend": "^6.6.0",
-    "govuk-prototype-kit": "14.0.2",
+    "govuk-prototype-kit": "^14.0.5",
     "home-office-kit": "^1.2.0",
     "moment": "^2.31.0",
     "patch-package": "^8.0.1"
