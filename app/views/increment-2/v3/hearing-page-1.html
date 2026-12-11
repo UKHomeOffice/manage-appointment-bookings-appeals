@@ -1,0 +1,176 @@
+{% extends "layouts/main-header-nav" %}
+
+{% block content %}
+<div class="govuk-width-container">
+  <main class="govuk-main-wrapper">
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+
+        {{ govukBackLink({
+    text: "Back",
+    href: "javascript:window.history.back()"
+  }) }}
+
+  <br>
+  <br>
+
+<span class="govuk-caption-l">Birmingham</span>
+<h1 class="govuk-heading-l">PA/00023/2022</h1>
+
+<strong class="govuk-tag govuk-tag--green">Active</strong>
+
+<br><br>
+
+<p class="govuk-body"><strong>Hearing date:</strong> 30 November 2026</p>
+
+<h2 class="govuk-heading-m">Appellant details</h2>
+<dl class="govuk-summary-list">
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Appellant name
+    </dt>
+    <dd class="govuk-summary-list__value">
+      Firstname Lastname
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Appellant nationality
+    </dt>
+    <dd class="govuk-summary-list__value">
+      Nationality
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Hearing reference
+    </dt>
+    <dd class="govuk-summary-list__value">
+      1111-1111-1111-1111
+    </dd>
+  </div>
+</dl>
+
+<br>
+
+<h2 class="govuk-heading-m">Hearing details</h2>
+<dl class="govuk-summary-list">
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Hearing type
+    </dt>
+    <dd class="govuk-summary-list__value">
+      Substantive
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Case type
+    </dt>
+    <dd class="govuk-summary-list__value">
+      Refusal of protection claim
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Hearing location
+    </dt>
+    <dd class="govuk-summary-list__value">
+      Birmingham
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Hearing format
+    </dt>
+    <dd class="govuk-summary-list__value">
+      In person hearing
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Appeal tier
+    </dt>
+    <dd class="govuk-summary-list__value">
+      First-tier
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Hearing notes
+    </dt>
+    <dd class="govuk-summary-list__value">
+      
+    </dd>
+  </div>
+
+</dl>
+
+<button type="submit" class="govuk-button" data-module="govuk-button">
+  Add hearing note
+</button>
+
+<br>
+<br>
+
+<h2 class="govuk-heading-m">Flags and alerts</h2>
+<dl class="govuk-summary-list">
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Criminality
+    </dt>
+    <dd class="govuk-summary-list__value">
+      Potential identity issue
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Deportation risk
+    </dt>
+    <dd class="govuk-summary-list__value">
+      Inappropriate behaviour, potential identity issue
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Safeguarding
+    </dt>
+    <dd class="govuk-summary-list__value">
+      Inappropriate behaviour
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      24 week timescale
+    </dt>
+    <dd class="govuk-summary-list__value">
+      24 week appeal - supported
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Other
+    </dt>
+    <dd class="govuk-summary-list__value">
+      Unknown operation alert
+    </dd>
+  </div>
+
+</dl>
+
+<br>
+<br>
+
+<h2 class="govuk-heading-m">List details</h2>
+
+<p class="govuk-body">This hearing is not allocated to a list.</p>
+
+
+</div>
+</main>
+</div>
+</div>
+
+
+
+{% endblock %}

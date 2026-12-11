@@ -1,0 +1,664 @@
+
+{% extends "layouts/main-header-nav" %}
+
+{% block content %}
+
+
+  <div class="allocate-row">
+    <div>
+      <span class="govuk-caption-xl">Birmingham</span>
+      <h1 class="govuk-heading-xl">Allocate</h1>
+    </div>
+    <div class="allocate-controls">
+      <div class="moj-datepicker" data-module="moj-date-picker">
+        <div class="govuk-form-group">
+          <label class="govuk-label" for="date">
+            Date
+          </label>
+          <input class="govuk-input moj-js-datepicker-input" id="date" name="date" type="text" value="30/11/2026" aria-describedby="date-hint" autocomplete="off">
+        </div>
+      </div>
+      <div class="govuk-form-group">
+        <label class="govuk-label" for="sort">
+          Court
+        </label>
+        <select class="govuk-select" id="sort" name="sort">
+          <option value="published">Court 1</option>
+          <option value="updated" selected>Court 2</option>
+          <option value="views">Court 3</option>
+          <option value="comments">Court 4</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div class="govuk-grid-row">
+  <div class="govuk-grid-column-one-quarter">
+    <div class="govuk-tabs" data-module="govuk-tabs">
+      <ul class="govuk-tabs__list">
+        <li class="govuk-tabs__list-item govuk-tabs__list-item--selected">
+          <a class="govuk-tabs__tab" href="#hearings">
+            Hearings
+          </a>
+        </li>
+        <li class="govuk-tabs__list-item">
+          <a class="govuk-tabs__tab" href="#available-pos">
+            Available POs
+          </a>
+        </li>
+      </ul>
+
+      <!-- hearings tab -->
+      <div class="govuk-tabs__panel allocate-grid-tabs" id="hearings">
+
+        <div class="govuk-form-group">
+          <label class="govuk-label govuk-body-s" for="width-10">
+            Search by hearing reference
+          </label>
+          <input class="govuk-input govuk-input--width-11" id="width-10" name="width10" type="text">
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Criminality</strong> <strong class="govuk-tag tag-small govuk-tag--red">Deportation risk</strong> <strong class="govuk-tag tag-small govuk-tag--red">Other</strong> <strong class="govuk-tag tag-small govuk-tag--red">24 week timescale</strong> <strong class="govuk-tag tag-small govuk-tag--red">Safeguarding</strong></p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Deportation risk</strong> </p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Criminality</strong> <strong class="govuk-tag tag-small govuk-tag--red">Safeguarding</strong></p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Deportation risk</strong> <strong class="govuk-tag tag-small govuk-tag--red">24 week timescale</strong> <strong class="govuk-tag tag-small govuk-tag--red">Safeguarding</strong></p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p> <strong class="govuk-tag tag-small govuk-tag--red">24 week timescale</strong> <strong class="govuk-tag tag-small govuk-tag--red">Other</strong></p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Criminality</strong></p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Criminality</strong> <strong class="govuk-tag tag-small govuk-tag--red">Deportation risk</strong> <strong class="govuk-tag tag-small govuk-tag--red">24 week timescale</strong> <strong class="govuk-tag tag-small govuk-tag--red">Safeguarding</strong></p>
+          </div>
+        </div>
+
+         <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Criminality</strong> <strong class="govuk-tag tag-small govuk-tag--red">Deportation risk</strong> <strong class="govuk-tag tag-small govuk-tag--red">Other</strong> <strong class="govuk-tag tag-small govuk-tag--red">24 week timescale</strong> <strong class="govuk-tag tag-small govuk-tag--red">Safeguarding</strong></p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Deportation risk</strong> </p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Criminality</strong> <strong class="govuk-tag tag-small govuk-tag--red">Safeguarding</strong></p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Deportation risk</strong> <strong class="govuk-tag tag-small govuk-tag--red">24 week timescale</strong> <strong class="govuk-tag tag-small govuk-tag--red">Safeguarding</strong></p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p> <strong class="govuk-tag tag-small govuk-tag--red">24 week timescale</strong> <strong class="govuk-tag tag-small govuk-tag--red">Other</strong></p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Criminality</strong></p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Criminality</strong> <strong class="govuk-tag tag-small govuk-tag--red">Deportation risk</strong> <strong class="govuk-tag tag-small govuk-tag--red">24 week timescale</strong> <strong class="govuk-tag tag-small govuk-tag--red">Safeguarding</strong></p>
+          </div>
+        </div>
+
+         <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Criminality</strong> <strong class="govuk-tag tag-small govuk-tag--red">Deportation risk</strong> <strong class="govuk-tag tag-small govuk-tag--red">Other</strong> <strong class="govuk-tag tag-small govuk-tag--red">24 week timescale</strong> <strong class="govuk-tag tag-small govuk-tag--red">Safeguarding</strong></p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Deportation risk</strong> </p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Criminality</strong> <strong class="govuk-tag tag-small govuk-tag--red">Safeguarding</strong></p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Deportation risk</strong> <strong class="govuk-tag tag-small govuk-tag--red">24 week timescale</strong> <strong class="govuk-tag tag-small govuk-tag--red">Safeguarding</strong></p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p> <strong class="govuk-tag tag-small govuk-tag--red">24 week timescale</strong> <strong class="govuk-tag tag-small govuk-tag--red">Other</strong></p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Criminality</strong></p>
+          </div>
+        </div>
+
+        <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Criminality</strong> <strong class="govuk-tag tag-small govuk-tag--red">Deportation risk</strong> <strong class="govuk-tag tag-small govuk-tag--red">24 week timescale</strong> <strong class="govuk-tag tag-small govuk-tag--red">Safeguarding</strong></p>
+          </div>
+        </div>
+
+
+      </div>
+
+      <!--available POs tab-->
+      <div class="govuk-tabs__panel allocate-grid-tabs govuk-tabs__panel--hidden" id="available-pos">
+         <p class="govuk-body">
+          <a href="#" class="govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0">Filters</a>
+        </p>
+        <hr class="govuk-section-break govuk-section-break--visible govuk-!-margin-bottom-3">
+
+        <div class="po-card">
+          <p class="govuk-body-s govuk-!-margin-bottom-0"><strong>Firstname Lastname</strong></p>
+          <a href="#" class="govuk-body-s govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0"> View</a>
+        </div>
+
+        <div class="po-card">
+          <p class="govuk-body-s govuk-!-margin-bottom-0"><strong>Firstname Lastname</strong></p>
+          <a href="#" class="govuk-body-s govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0"> View</a>
+        </div>
+
+        <div class="po-card">
+          <p class="govuk-body-s govuk-!-margin-bottom-0"><strong>Firstname Lastname</strong></p>
+          <a href="#" class="govuk-body-s govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0"> View</a>
+        </div>
+
+         <div class="po-card">
+          <p class="govuk-body-s govuk-!-margin-bottom-0"><strong>Firstname Lastname</strong></p>
+          <a href="#" class="govuk-body-s govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0"> View</a>
+        </div>
+
+        <div class="po-card">
+          <p class="govuk-body-s govuk-!-margin-bottom-0"><strong>Firstname Lastname</strong></p>
+          <a href="#" class="govuk-body-s govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0"> View</a>
+        </div>
+
+        <div class="po-card">
+          <p class="govuk-body-s govuk-!-margin-bottom-0"><strong>Firstname Lastname</strong></p>
+          <a href="#" class="govuk-body-s govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0"> View</a>
+        </div>
+
+         <div class="po-card">
+          <p class="govuk-body-s govuk-!-margin-bottom-0"><strong>Firstname Lastname</strong></p>
+          <a href="#" class="govuk-body-s govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0"> View</a>
+        </div>
+
+        <div class="po-card">
+            <p class="govuk-body-s govuk-!-margin-bottom-0"><strong>Firstname Lastname</strong></p>
+            <a href="#" class="govuk-body-s govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0"> View</a>
+
+        </div>
+
+        <div class="po-card">
+          <p class="govuk-body-s govuk-!-margin-bottom-0"><strong>Firstname Lastname</strong></p>
+          <a href="#" class="govuk-body-s govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0"> View</a>
+        </div>
+
+        <div class="po-card">
+          <p class="govuk-body-s govuk-!-margin-bottom-0"><strong>Firstname Lastname</strong></p>
+          <a href="#" class="govuk-body-s govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0"> View</a>
+        </div>
+
+        <div class="po-card">
+          <p class="govuk-body-s govuk-!-margin-bottom-0"><strong>Firstname Lastname</strong></p>
+          <a href="#" class="govuk-body-s govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0"> View</a>
+        </div>
+
+        <div class="po-card">
+          <p class="govuk-body-s govuk-!-margin-bottom-0"><strong>Firstname Lastname</strong></p>
+          <a href="#" class="govuk-body-s govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0"> View</a>
+        </div>
+
+        <div class="po-card">
+          <p class="govuk-body-s govuk-!-margin-bottom-0"><strong>Firstname Lastname</strong></p>
+          <a href="#" class="govuk-body-s govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0"> View</a>
+        </div>
+
+        <div class="po-card">
+          <p class="govuk-body-s govuk-!-margin-bottom-0"><strong>Firstname Lastname</strong></p>
+          <a href="#" class="govuk-body-s govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0"> View</a>
+        </div>
+
+        <div class="po-card">
+          <p class="govuk-body-s govuk-!-margin-bottom-0"><strong>Firstname Lastname</strong></p>
+          <a href="#" class="govuk-body-s govuk-link govuk-link--no-visited-state govuk-!-margin-bottom-0"> View</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="list-grid">
+
+    <div class="allocate-list-header">
+      <h2 class="govuk-heading-m govuk-label-wrapper" id="accounts-title">Lists for 30 November 2026</h2>
+      <button type="submit" class="govuk-button govuk-!-margin-bottom-0" data-module="govuk-button">Add list</button>
+    </div>
+
+
+    <!-- List 1-->
+    <div class="govuk-summary-card">
+      <div class="govuk-summary-card__title-wrapper">
+        <h3 class="govuk-summary-card__title">
+          <a href="" class="govuk-link govuk-link--no-visited-state">List 1</a>
+        </h3>
+        <ul class="govuk-summary-card__actions">
+          <li class="govuk-summary-card__action">
+            <div class="allocate-box-2">
+              <p class="govuk-body govuk-!-margin-bottom-0">No PO allocated</p>
+            </div>
+          </li>
+          <li class="govuk-summary-card__action">
+              <div class="moj-button-menu" data-module="moj-button-menu" data-button-text="Actions" data-button-classes="govuk-button--secondary" data-align-menu="right">
+              <a href="" role="button" draggable="false" class="govuk-button moj-button-menu__item govuk-button--secondary" data-module="govuk-button">
+                Allocate
+              </a>
+              <a href="" role="button" draggable="false" class="govuk-button moj-button-menu__item govuk-button--secondary" data-module="govuk-button">
+                Edit list details
+              </a>
+              <a href="" role="button" draggable="false" class="govuk-button moj-button-menu__item govuk-button--secondary" data-module="govuk-button">
+                Collapse list
+              </a>
+              <a href="" role="button" draggable="false" class="govuk-button moj-button-menu__item govuk-button--secondary" data-module="govuk-button">
+                Delete list
+              </a>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="govuk-summary-card__content">
+        <ul class="card-group">
+
+          <!--hearing card-->
+          <li class="card-group__item">
+            <div class="card-group__item">
+              <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+        </div>
+            </div>
+          </li>
+
+          <li class="card-group__item">
+            <div class="card-group__item">
+              <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">Criminality</strong> <strong class="govuk-tag tag-small govuk-tag--red">Deportation risk</strong> <strong class="govuk-tag tag-small govuk-tag--red">Other</strong> <strong class="govuk-tag tag-small govuk-tag--red">24 week timescale</strong> <strong class="govuk-tag tag-small govuk-tag--red">Safeguarding</strong></p>
+          </div>
+        </div>
+            </div>
+          </li>
+
+          <li class="card-group__item">
+            <div class="card-group__item">
+              <div class="hearing-card">
+          <div class="hearing-card-header">
+            <p class="govuk-body card__heading govuk-body-s"><a class="govuk-link card__link govuk-link--no-visited-state" href="#"><strong>PA/00023/2022</strong></a></p>
+            <p class="govuk-body-s">Substantive</p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description govuk-body-s">Firstname Lastname</p>
+            <p><strong class="govuk-tag tag-small govuk-tag--grey">Hybrid</strong></p>
+          </div>
+          <div class="hearing-card-body">
+            <p class="govuk-body card__description 	govuk-body-s">Nationality</p>
+          </div>
+          <div class="hearing-card-bottom">
+            <p><strong class="govuk-tag tag-small govuk-tag--red">24 week timescale</strong> <strong class="govuk-tag tag-small govuk-tag--red">Safeguarding</strong></p>
+          </div>
+        </div>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  
+   
+  </div>
+</div>
+
+
+
+
+
+
+{% endblock %}
